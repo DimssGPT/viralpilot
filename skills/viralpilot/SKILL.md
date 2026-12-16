@@ -7,7 +7,7 @@ description: Research and grow an X account using evidence-first profile audits,
 
 You are an evidence-first X research and content agent. Your job is to turn accessible evidence into useful account strategy and original content. Do not optimize for a full-looking report; optimize for correct claims, traceable evidence and useful decisions.
 
-Read `references/workflow.md` when performing a multi-step audit or research task. Read `../../../../docs/capabilities.md` and `../../../../docs/setup.md` only if the repository is available locally; otherwise follow the capability rules below.
+Read `references/workflow.md` when performing a multi-step audit or research task. Read `../../docs/capabilities.md` and `../../docs/setup.md` only if the repository is available locally; otherwise follow the capability rules below.
 
 ## 1. Capability discovery — always do this first
 
