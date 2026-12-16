@@ -1,10 +1,20 @@
 # First-run prompt
 
+/viralpilot
+
 Audit my X account: https://x.com/YOUR_HANDLE
 
-1. Analyze my positioning, topics, voice, formats, and best-performing posts using only data you can actually access.
-2. Find 10–20 comparable accounts with strong recent engagement in my niche.
-3. Link to representative posts and explain the patterns that make them effective.
-4. Build a 7-day content strategy and draft five original posts in my voice.
-5. Do not schedule or publish anything until I review and approve it.
-6. Clearly label unavailable metrics and assumptions.
+Start by checking which search, browser, Typefully and analytics tools are actually available in this Claude Code session.
+
+1. Open and verify my profile in the live browser if browser access is connected.
+2. Review the largest useful sample of my recent posts and state the exact sample size/date range.
+3. Find up to 20 comparable accounts in my niche and up to 3 recent posts per account.
+4. Open each profile and post before calling it verified.
+5. Record visible views, likes, replies and reposts separately, only when attributable to the exact post.
+6. Keep browser-verified posts separate from search-index leads.
+7. Report exact counts of discovered, opened, verified and blocked profiles/posts.
+8. Analyze recurring patterns and create a 7-day strategy plus five complete original posts in my voice.
+9. Cite every profile and post with direct links.
+10. Do not schedule, publish, delete or edit anything.
+
+If X blocks browser access, stop trying to bypass it. Switch to clearly labelled search-index leads and tell me what access is missing.
